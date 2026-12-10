@@ -1,0 +1,694 @@
+{
+  "site": "https://showerbox.kacatempered.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/aksesoris/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/akrilik/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/kaca-buram/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/kaca-tempered/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/frame/",
+      "score": 90
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 85
+    },
+    {
+      "url": "/model/bathtub-walls/",
+      "score": 90
+    },
+    {
+      "url": "/model/",
+      "score": 90
+    },
+    {
+      "url": "/model/pentagonal-corner/",
+      "score": 90
+    },
+    {
+      "url": "/model/rectangle/",
+      "score": 90
+    },
+    {
+      "url": "/model/square-corner/",
+      "score": 90
+    },
+    {
+      "url": "/opening-system/fixed/",
+      "score": 90
+    },
+    {
+      "url": "/opening-system/folding/",
+      "score": 90
+    },
+    {
+      "url": "/opening-system/sliding/",
+      "score": 90
+    },
+    {
+      "url": "/opening-system/swing/",
+      "score": 90
+    },
+    {
+      "url": "/pasang/fasilitas-kesehatan/",
+      "score": 90
+    },
+    {
+      "url": "/pasang/hotel/",
+      "score": 90
+    },
+    {
+      "url": "/pasang/",
+      "score": 90
+    },
+    {
+      "url": "/pasang/rumah/",
+      "score": 90
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 82
+    },
+    {
+      "url": "/shower-box-ambon/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banda-aceh/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bandar-lampung/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bandung/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bangkalan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banjar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banjarbaru/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banjarmasin/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banjarnegara/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bantul/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banyumas/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-banyuwangi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-batam/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-batang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-batu/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bau-bau/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bengkulu/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bima/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-binjai/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bitung/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-blitar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-blora/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bogor/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bojonegoro/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bondowoso/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bontang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-boyolali/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-brebes/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-bukit-tinggi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-cianjur/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-cilacap/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-cilegon/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-cimahi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-demak/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-denpasar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-depok/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-dumai/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-garut/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-gorontalo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-gresik/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-grobogan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-gunungkidul/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-indramayu/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jakarta-barat/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jakarta-pusat/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jakarta-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jakarta-timur/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jambi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jayapura/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jember/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jepara/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-jombang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-karanganyar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-karawang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kebumen/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kediri/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kendal/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kepulauan-seribu/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-klaten/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kudus/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kulon-progo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kuningan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-kupang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-lamongan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-langsa/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-lhokseumawe/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-lubuklinggau/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-lumajang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-madiun/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-magelang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-magetan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-majalengka/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-makassar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-malang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-manado/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-mataram/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-medan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-metro/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-mojokerto/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-nganjuk/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-ngawi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pacitan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-padang-sidempuan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-padang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-palangkaraya/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-palembang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-palopo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-palu/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pamekasan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pandeglang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pangandaran/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pangkalpinang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-parepare/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pasuruan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pati/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pekalongan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pekanbaru/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pemalang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-ponorogo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-pontianak/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-prabumulih/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-probolinggo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-purbalingga/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-purwakarta/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-purworejo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-rembang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-salatiga/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-samarinda/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sampang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-semarang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-serang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-singkawang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-situbondo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sleman/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-solo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sorong/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sragen/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-subang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sukabumi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sukoharjo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sumedang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-sumenep/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-surabaya/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tangerang-selatan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tanjungbalai/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tanjungpinang/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tarakan/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tasikmalaya/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tebingtinggi/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tegal/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-temanggung/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-ternate/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-trenggalek/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tuban/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-tulungagung/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-wonogiri/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-wonosobo/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box-yogyakarta/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 90
+    },
+    {
+      "url": "/terms-and-conditions/",
+      "score": 82
+    },
+    {
+      "url": "/ukuran/",
+      "score": 90
+    }
+  ]
+}
